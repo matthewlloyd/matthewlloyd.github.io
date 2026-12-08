@@ -9,13 +9,23 @@
   <title>Matthew Lloyd’s Projects</title>
   <style>
     :root {
-      color-scheme: light;
+      color-scheme: light dark;
       --paper: #f4f7f8;
       --ink: #162b38;
       --body: #405664;
       --link: #005475;
       --rule: #9bb5c2;
       font-family: "Avenir Next", Avenir, system-ui, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #14232e;
+        --ink: #edf5f8;
+        --body: #bdced8;
+        --link: #8fd2ee;
+        --rule: #617c8e;
+      }
     }
 
     body {
